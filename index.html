@@ -4,76 +4,118 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="images/pc.png">
-    <style>
-        .page{
-            width: 100%;
-            font-family: Arital;
-        }
-        /* .Header */
-        .header{
-            background:  #333;
-            color: wheat;
-            padding: 15px;
-            text-align: center;
-
-        }
-
-        /* .content area */
-        .content{
-              disply: flex;
-        }
-        /* .Left side */
-        .left{
-            width: 30%;
-            background: #f2f2f2;
-            padding: 15px;
-        }
-        /* .Right side */
-        .right{
-            width: 70%;
-            background: #ffffff;
-            padding: 15px;
-        }
-        /* .Footer */
-        .footer{
-            background: #333;
-            color: wheat;
-            text-align: center;
-            padding: 10px;
-        }
-    </style>
+    
     <title>MY WEBLING SITE</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Hind siliguri', sans-serif;
+            background: linear-gradient(135deg, #667ee2 0%, #764 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: aliceblue;
+        }
+        h2{
+            margin: 25px;
+            padding-right: 0;
+        }
+        p{
+            margin: 25px;
+        }
+        .glass-container {
+            background: rgb(78, 76, 76);
+            backdrop-filter: blur(11px);
+            padding: 90px;
+            margin: 50px;
+            border-radius: 19px;
+            width: 91%;
+            max-width: 900px;
+            box-shadow: 0 9px 31px rgb(156, 156, 156);
+            border: 2px solid rgba(129, 129, 129, 0.212);
+            text-align: center;
+
+        }
+        
+        main{
+            max-width: 900px;
+            margin: 23px auto;
+            padding: 1px 23px;
+        }
+        .grid-layout {
+            display: grid;
+            grid-template-columns: ;
+            repeat(auto-fit, minmax 199px, 1fr));
+            gap: 22px;
+            margin-top: 31px;
+        }
+        .card {
+            background: rgb(40, 67, 73);
+            padding: 21px;
+            border-radius: 16px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .card:hover {
+            background:rgb(39, 74, 83);
+            transform: translateY(-13px);
+        }
+        .btn:hover{display: inline-block;
+            margin-top: 21px;
+            padding: 11px 25px;
+            background: rgb(96, 53, 146);
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.2s;
+            transform: translateY(-12px);
+            cursor: pointer;
+        }
+    
+
+    </style>
 
 </head>
 <body>
-    <div class="page">
+    <header class="glass-contanter">
+        <h2 class="mt">Apni ki programer <br> hote can</h2>
+            <p>Apni ki programar <br> hote can, tah hole <br> aj thekai
+                niomito coding <br> onoshilon shuru karun. 
+                </p>
+    </header>
+    <main>
+        <section class="grid-layout">
+            <h1 class="contant">Glad Youre Here</h1>
+        <p class="mt">Take a look arond and feel free to say hi!</p>
 
-        <div class="header">
-            <h1>Amader Website Apmake Sagothom</h1>
-        </div>
-
-        <div class="content">
-            <div class="left"> 
-                <h3>Menu</h3>
-                <ul>
-                    <li type="square">Home</li>
-                    <li type="square">About</li>
-                    <li type="square">content</li>
-                </ul>
-            </div>
             
-            <div class="right">
-                <h2>Naruto World</h2>
-                <p> Naruto his exercitationem tenetur numquam quidem, quas corporis sed expedita reiciendis voluptatibus sapiente facere, nemo tempora sunt sequi architecto aliquam quam nulla ad! Repudiandae praesentium porro earum, possimus ipsum pariatur quod architecto. </p>
-            </div>
+        </section>
+        <section class="card">
+            <h3>Programing ken shikh ben</h3>
+            <p>Programing kajer koy ekta udaharan dewya holo</p>
+        </section>
+        <div class="card">
+        <ul >
+            <li type="square">software wo app toiri korte parben.</li>
+            
+            <li type="square">website banate parben.</li>
+            <li type="square">somossar somadan droto korte parben.</li>
+            <li type="square">valo cakri ebong freelancing er sojog ase. </li>
+        </ul>
+        </div>
+        <div>
+            <br>
+            <a href="second.html"target=_"blank" class="btn">strat now</a>
         </div>
 
-        <div class="pooter">
-            <p>&copy; 2026 my Website design</p>
+    </main>
 
-        </div>
-
-    </div>
     
+<footer class="mtt">
+    <p>&copy; 2026 Amader Website Design kora hoyesa </p>
+</footer>
+
 </body>
 </html>
